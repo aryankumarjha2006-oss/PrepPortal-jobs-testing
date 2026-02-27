@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Portal | PrepPortal</title>
+    <link rel="stylesheet" href="index.css">
+    <style>
+        .jobs-header {
+            padding: 8rem 0 3rem;
+            background: linear-gradient(to bottom, rgba(99, 102, 241, 0.05), transparent);
+        }
+
+        .search-bar {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .search-bar input {
+            flex: 1;
+            padding: 1rem;
+            border-radius: 12px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            color: white;
+            outline: none;
+        }
+
+        .job-card {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            transition: var(--transition);
+        }
+
+        .job-card:hover {
+            border-color: var(--accent-secondary);
+            transform: scale(1.01);
+        }
+
+        .company-logo {
+            width: 50px;
+            height: 50px;
+            background: var(--surface-hover);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 1.5rem;
+            font-weight: bold;
+            color: var(--accent-secondary);
+        }
+
+        .job-info h3 {
+            margin-bottom: 0.25rem;
+        }
+
+        .job-meta {
+            display: flex;
+            gap: 1.5rem;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+        }
+
+        .job-meta span {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .ctc {
+            color: var(--accent-secondary);
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+    </style>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <nav>
+        <div class="container nav-content">
+            <div class="logo">PrepPortal</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="jobs.html" style="color: var(--text-primary)">Jobs</a></li>
+                <li><a href="prep.html">Preparation</a></li>
+                <li><a href="companies.html">Companies</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="jobs-header">
+        <div class="container text-center">
+            <h1 class="section-title">Explore Opportunities</h1>
+            <div class="search-bar glass">
+                <input type="text" placeholder="Search for jobs, companies, or skills...">
+                <button class="btn btn-primary">Search</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="job-list">
+            <!-- Job Card 1 -->
+            <div class="job-card glass">
+                <div style="display: flex; align-items: center;">
+                    <div class="company-logo">G</div>
+                    <div class="job-info">
+                        <h3>Software Engineer II</h3>
+                        <p style="color: var(--text-secondary)">Google</p>
+                        <div class="job-meta">
+                            <span><i data-lucide="map-pin" size="16"></i> Mountain View, CA</span>
+                            <span><i data-lucide="clock" size="16"></i> Full-time</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="text-align: right;">
+                    <div class="ctc">$150k - $220k</div>
+                    <button class="btn glass" style="margin-top: 0.5rem;">Apply Now</button>
+                </div>
+            </div>
+
+            <!-- Job Card 2 -->
+            <div class="job-card glass">
+                <div style="display: flex; align-items: center;">
+                    <div class="company-logo">M</div>
+                    <div class="job-info">
+                        <h3>Frontend Developer</h3>
+                        <p style="color: var(--text-secondary)">Microsoft</p>
+                        <div class="job-meta">
+                            <span><i data-lucide="map-pin" size="16"></i> Remote / Bangalore</span>
+                            <span><i data-lucide="clock" size="16"></i> Full-time</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="text-align: right;">
+                    <div class="ctc">₹18L - ₹32L</div>
+                    <button class="btn glass" style="margin-top: 0.5rem;">Apply Now</button>
+                </div>
+            </div>
+
+            <!-- Job Card 3 -->
+            <div class="job-card glass">
+                <div style="display: flex; align-items: center;">
+                    <div class="company-logo">A</div>
+                    <div class="job-info">
+                        <h3>Systems Engineer</h3>
+                        <p style="color: var(--text-secondary)">Amazon</p>
+                        <div class="job-meta">
+                            <span><i data-lucide="map-pin" size="16"></i> Hyderabad, India</span>
+                            <span><i data-lucide="clock" size="16"></i> Full-time</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="text-align: right;">
+                    <div class="ctc">₹24L - ₹40L</div>
+                    <button class="btn glass" style="margin-top: 0.5rem;">Apply Now</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>

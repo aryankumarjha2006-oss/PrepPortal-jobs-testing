@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSA Tracker | PrepPortal</title>
+    <link rel="stylesheet" href="index.css">
+    <style>
+        .topic-section {
+            margin-bottom: 3rem;
+        }
+
+        .topic-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 1.5rem;
+            background: var(--surface-hover);
+            border-radius: 12px;
+            cursor: pointer;
+            border: 1px solid var(--border);
+        }
+
+        .problem-list {
+            padding: 1rem 0;
+        }
+
+        .problem-row {
+            display: grid;
+            grid-template-columns: 50px 1fr 100px 100px;
+            padding: 1rem 1.5rem;
+            border-bottom: 1px solid var(--border);
+            align-items: center;
+        }
+
+        .problem-row:hover {
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .difficulty {
+            font-size: 0.8rem;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            text-transform: uppercase;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .easy {
+            color: #10b981;
+            background: rgba(16, 185, 129, 0.1);
+        }
+
+        .medium {
+            color: #f59e0b;
+            background: rgba(245, 158, 11, 0.1);
+        }
+
+        .hard {
+            color: #ef4444;
+            background: rgba(239, 68, 68, 0.1);
+        }
+
+        .progress-bar-container {
+            width: 100%;
+            height: 10px;
+            background: var(--surface);
+            border-radius: 5px;
+            margin: 2rem 0 4rem;
+            overflow: hidden;
+        }
+
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
+            width: 45%;
+        }
+    </style>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <nav>
+        <div class="container nav-content">
+            <div class="logo">PrepPortal</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="jobs.html">Jobs</a></li>
+                <li><a href="prep.html">Preparation</a></li>
+                <li><a href="companies.html">Companies</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container" style="padding-top: 8rem;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-end;">
+            <div>
+                <h1>DSA SDE Sheet</h1>
+                <p style="color: var(--text-secondary)">Master Data Structures & Algorithms topic by topic.</p>
+            </div>
+            <div style="text-align: right;">
+                <span style="font-weight: bold;">Completion: 45%</span>
+                <p style="font-size: 0.9rem; color: var(--text-secondary)">125 / 280 Solved</p>
+            </div>
+        </div>
+
+        <div class="progress-bar-container">
+            <div class="progress-bar"></div>
+        </div>
+
+        <!-- Arrays -->
+        <div class="topic-section">
+            <div class="topic-header">
+                <h3>1. Arrays & Hashing</h3>
+                <span><i data-lucide="chevron-down"></i></span>
+            </div>
+            <div class="problem-list">
+                <div class="problem-row">
+                    <input type="checkbox" checked>
+                    <span>Reverse the Array</span>
+                    <span class="difficulty easy">Easy</span>
+                    <a href="#" style="color: var(--accent-secondary)"><i data-lucide="external-link" size="16"></i></a>
+                </div>
+                <div class="problem-row">
+                    <input type="checkbox" checked>
+                    <span>Maximum and Minimum element in an Array</span>
+                    <span class="difficulty easy">Easy</span>
+                    <a href="#" style="color: var(--accent-secondary)"><i data-lucide="external-link" size="16"></i></a>
+                </div>
+                <div class="problem-row">
+                    <input type="checkbox">
+                    <span>Kth Max/Min element in an Array</span>
+                    <span class="difficulty medium">Medium</span>
+                    <a href="#" style="color: var(--accent-secondary)"><i data-lucide="external-link" size="16"></i></a>
+                </div>
+                <div class="problem-row">
+                    <input type="checkbox">
+                    <span>Sort an array of 0s, 1s and 2s</span>
+                    <span class="difficulty medium">Medium</span>
+                    <a href="#" style="color: var(--accent-secondary)"><i data-lucide="external-link" size="16"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Matrix -->
+        <div class="topic-section">
+            <div class="topic-header">
+                <h3>2. Matrix</h3>
+                <span><i data-lucide="chevron-right"></i></span>
+            </div>
+        </div>
+
+        <!-- Strings -->
+        <div class="topic-section">
+            <div class="topic-header">
+                <h3>3. Strings</h3>
+                <span><i data-lucide="chevron-right"></i></span>
+            </div>
+        </div>
+    </main>
+
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>

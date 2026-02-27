@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preparation Hub | PrepPortal</title>
+    <link rel="stylesheet" href="index.css">
+    <style>
+        .prep-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .prep-card {
+            padding: 3rem;
+            text-align: left;
+            position: relative;
+        }
+
+        .prep-card h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .prep-card ul {
+            list-style: none;
+            margin: 1.5rem 0;
+            color: var(--text-secondary);
+        }
+
+        .prep-card li {
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .prep-card li::before {
+            content: "→";
+            color: var(--accent-primary);
+        }
+
+        .badge {
+            position: absolute;
+            top: 2rem;
+            right: 2rem;
+            padding: 0.4rem 1rem;
+            background: var(--accent-primary);
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+    </style>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <nav>
+        <div class="container nav-content">
+            <div class="logo">PrepPortal</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="jobs.html">Jobs</a></li>
+                <li><a href="prep.html" style="color: var(--text-primary)">Preparation</a></li>
+                <li><a href="companies.html">Companies</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container" style="padding-top: 8rem;">
+        <div class="section-title">
+            <img src="assets/prep.png" alt="Prep Hub" style="width: 100%; max-height: 300px; object-fit: cover; border-radius: 20px; margin-bottom: 2rem; border: 1px solid var(--border);">
+            <h1>Select Your Focus</h1>
+            <p>Comprehensive study material and practice problems for every round.</p>
+        </div>
+
+        <div class="prep-grid">
+            <!-- Aptitude -->
+            <div class="prep-card glass">
+                <i data-lucide="calculator" size="48"
+                    style="color: var(--accent-secondary); margin-bottom: 1.5rem;"></i>
+                <h2>Aptitude & Logical</h2>
+                <p>Master Quantitative, Reasoning, and Verbal ability with topic-wise notes.</p>
+                <ul>
+                    <li>Number Systems & LCM/HCF</li>
+                    <li>Time, Speed & Distance</li>
+                    <li>Syllogism & Direction Sense</li>
+                </ul>
+                <button class="btn btn-primary">Resource Library</button>
+            </div>
+
+            <!-- DSA -->
+            <div class="prep-card glass">
+                <div class="badge">Recommended</div>
+                <i data-lucide="binary" size="48" style="color: var(--accent-secondary); margin-bottom: 1.5rem;"></i>
+                <h2>DSA Sheet</h2>
+                <p>Curated list of 450+ problems from Striver, Love Babbar, and Frauz.</p>
+                <ul>
+                    <li>Arrays, Strings, Linked Lists</li>
+                    <li>Trees & Graphs (Advanced)</li>
+                    <li>Dynamic Programming</li>
+                </ul>
+                <a href="dsa.html" class="btn btn-primary" style="text-decoration: none;">Launch Tracker</a>
+            </div>
+
+            <!-- Technical -->
+            <div class="prep-card glass">
+                <i data-lucide="cpu" size="48" style="color: var(--accent-secondary); margin-bottom: 1.5rem;"></i>
+                <h2>Technical Core</h2>
+                <p>Revision notes for CS fundamentals: OS, DBMS, Computer Networks, and OOPS.</p>
+                <ul>
+                    <li>SQL Query Cheat Sheets</li>
+                    <li>Deadlocks & Paging (OS)</li>
+                    <li>Normalization (DBMS)</li>
+                </ul>
+                <button class="btn btn-primary">View Guides</button>
+            </div>
+
+            <!-- HR -->
+            <div class="prep-card glass">
+                <i data-lucide="users" size="48" style="color: var(--accent-secondary); margin-bottom: 1.5rem;"></i>
+                <h2>HR & Behavioral</h2>
+                <p>Prepare for "Tell me about yourself" and STAR methodology questions.</p>
+                <ul>
+                    <li>Situational Question Bank</li>
+                    <li>Salary Negotiation Tips</li>
+                    <li>Mock Interview Questions</li>
+                </ul>
+                <button class="btn btn-primary">Start Prep</button>
+            </div>
+        </div>
+    </main>
+
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>

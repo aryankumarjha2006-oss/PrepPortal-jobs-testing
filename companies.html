@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Insights | PrepPortal</title>
+    <link rel="stylesheet" href="index.css">
+    <style>
+        .company-header {
+            padding: 8rem 0 3rem;
+        }
+
+        .company-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .company-info-card {
+            padding: 2rem;
+        }
+
+        .company-info-card img {
+            width: 60px;
+            height: 60px;
+            margin-bottom: 1rem;
+        }
+
+        .process-step {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border);
+        }
+
+        .step-number {
+            width: 30px;
+            height: 30px;
+            background: var(--accent-secondary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .details-list {
+            list-style: none;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin-top: 1rem;
+        }
+
+        .details-list li {
+            margin-bottom: 0.5rem;
+            padding-left: 1rem;
+            position: relative;
+        }
+
+        .details-list li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--accent-secondary);
+        }
+    </style>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <nav>
+        <div class="container nav-content">
+            <div class="logo">PrepPortal</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="jobs.html">Jobs</a></li>
+                <li><a href="prep.html">Preparation</a></li>
+                <li><a href="companies.html" style="color: var(--text-primary)">Companies</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="company-header container">
+        <h1>Company Hiring Processes</h1>
+        <p style="color: var(--text-secondary)">Crack the interview patterns of top tech giants.</p>
+    </header>
+
+    <main class="container">
+        <div class="company-grid">
+            <!-- Google -->
+            <div class="company-info-card glass">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <h2>Google</h2>
+                    <span style="color: var(--accent-primary); font-weight: bold;">Product Based</span>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <div>
+                        <strong>Online Assessment</strong>
+                        <p style="font-size: 0.85rem; color: var(--text-secondary)">2 Coding Questions (Medium-Hard)</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <div>
+                        <strong>Technical Interviews</strong>
+                        <p style="font-size: 0.85rem; color: var(--text-secondary)">4-5 Rounds (Focus on DS, Algorithms
+                            & System Design)</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <div>
+                        <strong>Googleyness & Leadership</strong>
+                        <p style="font-size: 0.85rem; color: var(--text-secondary)">Behavioral Round</p>
+                    </div>
+                </div>
+                <ul class="details-list">
+                    <li>Syllabus: Advanced Graphs, DP, Tries</li>
+                    <li>Eligibility: 7.0+ CGPA, No Active Backlogs</li>
+                    <li>Salary: 30 LPA - 60 LPA</li>
+                </ul>
+            </div>
+
+            <!-- TCS -->
+            <div class="company-info-card glass">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <h2>TCS (Ninja/Digital)</h2>
+                    <span style="color: var(--accent-secondary); font-weight: bold;">Service Based</span>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <div>
+                        <strong>TCS NQT</strong>
+                        <p style="font-size: 0.85rem; color: var(--text-secondary)">Aptitude, Verbal, Programming Logic,
+                            Coding</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <div>
+                        <strong>TR + MR + HR</strong>
+                        <p style="font-size: 0.85rem; color: var(--text-secondary)">Combined round covering all aspects
+                        </p>
+                    </div>
+                </div>
+                <ul class="details-list">
+                    <li>Syllabus: Foundations, Advanced Coding</li>
+                    <li>Eligibility: 60% Throughout Academics</li>
+                    <li>Salary: 3.5 LPA (Ninja) - 7 LPA (Digital)</li>
+                </ul>
+            </div>
+
+            <!-- Amazon -->
+            <div class="company-info-card glass">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <h2>Amazon</h2>
+                    <span style="color: var(--accent-primary); font-weight: bold;">E-Commerce Giant</span>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <div>
+                        <strong>OA + Debugging</strong>
+                        <p style="font-size: 0.85rem; color: var(--text-secondary)">Coding, Debugging, Work Simulation
+                        </p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <div>
+                        <strong>Technical Rounds</strong>
+                        <p style="font-size: 0.85rem; color: var(--text-secondary)">Emphasis on Coding & Leadership
+                            Principles</p>
+                    </div>
+                </div>
+                <ul class="details-list">
+                    <li>Syllabus: Hashing, Trees, 14 Leadership Principles</li>
+                    <li>Salary: 28 LPA - 45 LPA</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>
